@@ -1,0 +1,7 @@
+{
+  "name": "chat-tri",
+  "description": "Trigraph Chatbot",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
